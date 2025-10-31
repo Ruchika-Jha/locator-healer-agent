@@ -1,0 +1,7 @@
+com\locatorhealer\HealerInvocationHandler.class
+com\locatorhealer\utils\StringSimilarity.class
+com\locatorhealer\HealingConfig.class
+com\locatorhealer\HealerAgent$HealerInvocationHandler.class
+com\locatorhealer\HealerAgent.class
+com\locatorhealer\HealingStore.class
+com\locatorhealer\LocatorHealerAgent.class
